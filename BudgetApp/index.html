@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget App</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#4f46e5">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="container">
+      <h1>💰 Budget App</h1>
+
+      <div class="summary">
+        <div class="card">
+          <h3>Income</h3>
+          <p id="total-income">0 ₪</p>
+        </div>
+        <div class="card">
+          <h3>Expense</h3>
+          <p id="total-expense">0 ₪</p>
+        </div>
+        <div class="card balance-card">
+          <h3>Balance</h3>
+          <p id="balance">0 ₪</p>
+        </div>
+      </div>
+
+      <form id="entry-form">
+        <div class="form-row">
+          <label>סוג
+            <select id="type">
+              <option value="income">הכנסה</option>
+              <option value="expense">הוצאה</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>תיאור
+            <input type="text" id="description" placeholder="משכורת, מצרכים..." required />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>סכום
+            <input type="number" id="amount" min="0" step="0.01" required />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>תאריך
+            <input type="date" id="date" />
+          </label>
+        </div>
+
+        <button type="submit">הוסף</button>
+      </form>
+
+      <h2>רישומים</h2>
+      <table class="entries-table">
+        <thead>
+          <tr>
+            <th>סוג</th>
+            <th>תיאור</th>
+            <th>סכום</th>
+            <th>תאריך</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="entries-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
+

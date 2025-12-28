@@ -1,0 +1,17 @@
+{
+  "name": "Budget App",
+  "short_name": "תקציב",
+  "description": "אפליקציית ניהול תקציב אישי",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9Ijk2IiBmaWxsPSIjNGY0NmU1Ii8+CjxwYXRoIGQ9Ik0xMjMgODhjLTQuMDggMC04LjA0IDEtMTEuOTcgMi44Mi0zLjk0IDEuODEtNy4xMiA0LjQ2LTkuMTMgOC4wMy0yLjAxIDMuNTctMy4yMyA3LjktMy4yMyAxMi4zNnYtMjguNjNjMC0xMS4wOS04LjM3LTE5Ljk3LTE4LjQ2LTE5Ljk3SDE5LjQ2QyA4LjM3IDUxLjM2IDAgNTkuMjUgMCA3MC40NXYyOC42M2MwIDQuMzcgMS4yMiA4Ljc5IDMuMjMgMTIuMzZjMi4wMSA0LjU3IDUuMTkgNi4yMiA5LjEzIDguMDMgMy45NCAxLjgyIDcuODkgMi44MiAxMS45NyAyLjgyaDQ2YzQuMDggMCA4LjA0LTEgMTEuOTctMi44MiAzLjk0LTEuODEgNy4xMi00LjQ2IDkuMTMtOC4wMyAyLjAxLTMuNTcgMy4yMy03Ljk5IDMuMjMtMTIuMzZWNzAuNDZDMzEuMjMgNTEuMzYgMjIuODYgNDIuNDggMTIuNzcgMzEuMzZ6IiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
